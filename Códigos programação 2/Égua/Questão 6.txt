@@ -1,0 +1,22 @@
+Questão 6
+
+var matriz = [[15, 40, 75],[55, 85, 30],[90, 10, 45]];
+var soma = 0;
+var i;
+var t = tamanho(matriz);
+var resto;
+
+escreva(matriz);
+
+para (i = 0; i<t; i = i+1){
+soma = soma + matriz[0][i];
+soma = soma + matriz[1][i];
+soma = soma + matriz[2][i];
+}
+
+var media = 445/9;
+resto=media%1;
+media=media-resto;
+
+escreva("soma da diagonal: " + texto(soma));
+escreva("Média: " + texto(media));

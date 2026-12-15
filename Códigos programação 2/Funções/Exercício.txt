@@ -1,0 +1,124 @@
+# segundo codigo 
+
+lista_alunos = []
+
+# ----- 1 | Criar -----
+
+def criar(lista):
+    nome = input("Digite um nome: ")
+    lista.append(nome)
+    print("Aluno cadastrado!")
+        
+# ----- 2 | Listar -----
+
+def listar(lista):
+    if not lista:
+        print("Nenhum aluno cadastrado.")
+    else:
+        print("--- Alunos ---")
+        for aluno in lista:
+            print(aluno)
+                    
+# ----- 3 | Buscar -----
+
+def buscar(lista, nome):
+        
+    if nome in lista:
+        return lista.index(nome)
+    return -1
+
+# ----- 4 | Atualizar -----
+
+def atualizar(lista):
+    nome = input("Digite o nome do aluno que deseja atualizar: ")
+    i = buscar(lista, nome)
+            
+    if i != -1:
+        novo = input("Digite o novo nome: ")
+        lista[i] = novo
+        print("Aluno atualizado!")
+            
+    else:
+        print("Aluno não encontrado.")
+
+# ----- 5 | Deletar -----
+
+def excluir(lista):
+    nome = input("Digite o nome que deseja excluir: ")
+    i = buscar(lista, nome)
+            
+    if i != -1:
+        lista.pop(i)
+        print("Aluno excluido.")
+    
+    else:
+        print("Aluno não encontrado")
+   
+# ----- Menu -----
+
+while True:
+    
+    print()
+    
+    print("===== CRUD =====")
+    
+    print()
+    
+    print("1 | Criar")
+    
+    print("2 | Listar")
+    
+    print("3 | Buscar")
+    
+    print("4 | Atualizar")
+    
+    print("5 | Deletar")
+    
+    print("0 | Sair")
+    
+    print("================")
+
+    op = input("Digite a opção: ")
+
+    if op == "1":
+        criar(lista_alunos)
+
+    elif op == "2":
+        listar(lista_alunos)
+    
+    elif op == "3":
+    
+        nome = input("Digite o nome para consultar na lista de alunos: ")
+
+        posicao = -1                           
+
+        for i in range(len(lista_alunos)):
+
+            if lista_alunos[i].lower() == nome.lower():
+
+                posicao = i
+
+                break
+
+        if posicao != -1:
+
+            print(f"O aluno {lista_alunos[posicao]} está na posição {posicao}.")
+
+        else:
+
+            print(f" O aluno {nome} não está na lista.")
+
+        print("Lista atual:", lista_alunos)
+
+    elif op == "4":
+        atualizar(lista_alunos)
+
+    elif op == "5":
+        excluir(lista_alunos)
+
+    elif op == "0":
+        print("Encerrando o programa.")
+        break
+
+    else:
+        print("Opção inválida.")

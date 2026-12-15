@@ -1,0 +1,3 @@
+Fernando: Maria
+idade: 25
+turma: 3A000

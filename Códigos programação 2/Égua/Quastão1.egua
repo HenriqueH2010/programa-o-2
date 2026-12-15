@@ -1,0 +1,18 @@
+var v = [];
+
+para  (var i = 0 ; i < 20 ; i = i+1){
+
+v[i] = inteiro(aleatorio()*101);
+}
+
+escreva(v);
+
+var menor = v[0];
+
+para (var i = 0; i < tamanho(v); i = i + 1){
+    se(v[i] < menor){
+        menor=v[i];
+        escreva("trocou");
+    }
+}
+escreva("menor: " +texto(menor));

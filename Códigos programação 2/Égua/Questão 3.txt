@@ -1,0 +1,27 @@
+Questão 3
+
+var vetor = [];
+var troca;
+var j;
+var i;
+
+para (var i = 0; i < 10; i = i + 1){
+
+vetor[i] = inteiro(aleatório() * 11);
+
+}
+
+para (i = 0; i < 10; i = i + 1){
+para (j = i + 1; j < 10; j = j + 1){
+
+se (vetor[j] < vetor[i]){
+
+troca = vetor[i];
+vetor[i] = vetor[j];
+vetor[j] = troca;
+
+}
+}
+}
+
+escreva(vetor);

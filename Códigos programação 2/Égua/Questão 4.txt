@@ -1,0 +1,22 @@
+Questão 4
+
+var vetor = [];
+var i;
+var troca;
+
+para (i = 0; i < 8; i = i + 1){
+
+vetor[i] = inteiro(aleatório() * 11);
+
+}
+
+escreva("Sequência inicial: " + texto(vetor));
+para (i = 0; i < 4; i = i + 1){
+
+troca = vetor[i];
+vetor[i] = vetor[7-i];
+vetor[7-i] = troca;
+
+}
+
+escreva("Sequência Nova: " + texto(vetor));

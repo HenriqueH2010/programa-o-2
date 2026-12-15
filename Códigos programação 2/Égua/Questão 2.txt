@@ -1,0 +1,33 @@
+Questão 2
+
+var vz = [];
+var posicao;
+
+para (var i = 0; i < 20; i = i + 1) {
+    vz[i] = inteiro(aleatório() * 101);
+}
+
+escreva(vz);
+
+var menor = vz[0];
+posicao= 0;
+
+para (var i = 0; i < 20; i = i + 1) {
+    se (vz[i] < menor) {
+        menor = vz[i];
+        posicao = i;
+    }
+}
+
+escreva("Menor: " + texto(menor));
+escreva("Posição: " + texto(posicao));
+
+var qpar = 0;
+
+para (var i = 0; i < 20; i = i + 1) {
+    se (vz[i] % 2 == 0) {
+        qpar = qpar + 1;
+    }
+}
+
+escreva("Qpar: " + texto(qpar));
